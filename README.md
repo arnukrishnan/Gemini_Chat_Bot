@@ -31,7 +31,6 @@ Create a `.env` file:
 ```env
 DB_USERNAME=your_username
 DB_PASSWORD=your_password
-GEMINI_API_KEY=your_api_key
 ```
 
 ## 📌 API
