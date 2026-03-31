@@ -1,0 +1,16 @@
+# ===== Backend (Spring Boot) =====
+chat_bot_backend/target/
+chat_bot_backend/.idea/
+chat_bot_backend/*.log
+chat_bot_backend/application.properties
+chat_bot_backend/application.yml
+
+# ===== Frontend (React) =====
+chat_bot_frontend/node_modules/
+chat_bot_frontend/dist/
+chat_bot_frontend/build/
+chat_bot_frontend/.env
+
+# ===== Common =====
+.vscode/
+.DS_Store
