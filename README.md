@@ -24,14 +24,6 @@ npm install
 npm run dev
 ```
 
-## 🔐 Environment Variables
-
-Create a `.env` file:
-
-```env
-DB_USERNAME=your_username
-DB_PASSWORD=your_password
-```
 
 ## 📌 API
 
